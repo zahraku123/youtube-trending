@@ -1,0 +1,178 @@
+/* style.css (Tambahkan di bagian atas) */
+
+#filterControls {
+    /* display: none; DIHAPUS agar filter selalu terlihat */ 
+    margin-bottom: 20px;
+    text-align: center;
+    padding: 15px;
+    background-color: #282a36; /* Latar belakang filter yang sama dengan form */
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* ... (Kode CSS lainnya tetap sama) ... */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Latar belakang gelap seperti di gambar (hampir hitam) */
+    background-color: #171822; 
+    margin: 0;
+    padding: 0;
+    color: #f1f3f5; /* Teks default putih muda */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 30px;
+    /* Latar belakang container yang sedikit lebih terang dari body */
+    background: #1f212c; 
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4); /* Bayangan gelap yang menonjol */
+}
+
+h1 {
+    text-align: center;
+    color: #ffffff; /* Judul putih cerah */
+    margin-bottom: 30px;
+    font-weight: 600; 
+    letter-spacing: 0.5px;
+}
+
+form {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap; 
+    justify-content: center;
+    margin-bottom: 40px;
+    padding: 15px;
+    background-color: #282a36; /* Latar belakang form yang lebih jelas */
+    border-radius: 8px;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+input, select {
+    padding: 12px;
+    font-size: 15px;
+    border: 1px solid #44475a; /* Garis tepi abu-abu gelap */
+    border-radius: 6px;
+    flex-grow: 1;
+    min-width: 150px;
+    background-color: #383a59; /* Input field background */
+    color: #f8f8f2; /* Input text color */
+}
+
+/* Tombol Pencarian dan Tombol Lain */
+button {
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.3s, transform 0.2s;
+    font-weight: 700;
+}
+
+/* Tombol Pencarian */
+button[type="submit"] { 
+    background-color: #50fa7b; /* Aksen hijau neon/cerah */
+    color: #171822; 
+    font-weight: 700;
+}
+
+button[type="submit"]:hover {
+    background-color: #44cf6d;
+    transform: translateY(-1px);
+}
+
+/* Gaya untuk Kontrol Filter */
+#filterControls select, #filterControls button {
+    padding: 10px;
+    font-size: 14px;
+}
+#filterControls button {
+    background-color: #bd93f9; /* Aksen ungu lembut */
+    color: #171822;
+}
+#filterControls button:hover {
+    background-color: #a37fe0;
+}
+
+
+#results {
+    margin-top: 20px;
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 25px; 
+}
+
+/* --- Gaya Kartu Video (Dark Theme Card Style) --- */
+.video-item {
+    display: block; 
+    padding: 15px;
+    border: 1px solid #383a59; 
+    border-radius: 10px;
+    background-color: #282a36; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: box-shadow 0.3s, transform 0.3s;
+    cursor: default; 
+}
+
+.video-item:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 12px 24px rgba(78, 80, 107, 0.2); 
+}
+
+.video-item img {
+    width: 100%; 
+    height: auto;
+    aspect-ratio: 16 / 9; 
+    object-fit: cover;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.5); 
+}
+
+.video-item h3 {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+    color: #f8f8f2; 
+    font-weight: 600;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    height: 44px;
+    line-height: 1.2;
+}
+
+.video-item p {
+    margin: 4px 0;
+    color: #bd93f9; 
+    font-size: 14px;
+}
+
+.video-item p strong {
+    color: #ff79c6; 
+}
+
+/* Gaya Tombol Tonton di YouTube (.watch-button) */
+.watch-button {
+    display: block; 
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: #ff79c6; /* Aksen Pink/Magenta yang cerah */
+    color: #171822;
+    border: none;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s, opacity 0.3s;
+}
+
+.watch-button:hover {
+    background-color: #f85bba; 
+    opacity: 0.9;
+}
